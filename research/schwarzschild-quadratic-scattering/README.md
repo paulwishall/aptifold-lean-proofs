@@ -1,12 +1,19 @@
 # Exactly two rational parity mixtures in quadratic Schwarzschild scattering
 
-**Aptifold Research · 26 November 2026 · preprint for technical review**
+**Paul Wishall · Aptifold Research · Revised preprint v2 · 30 December 2026**
 
-[Run the referee checks](reproducibility/README.md#referee-quickstart) · [Read the preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering) · [Download the PDF](paper.pdf) · [View the TeX source](paper/schwarzschild.tex)
+[Read the revised preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering) · [v1 archive PDF](paper.pdf) · [v1 archive TeX](paper/schwarzschild.tex)
+
+The PDF and TeX here are the 26 November 2026 v1 archive. Theorem 1 and the five printed bounds in Table 1 match v2.
 
 Two incoming gravitational waves at the same frequency generate a daughter wave at twice that frequency. In the highest-angular-momentum channel on Schwarzschild, exactly two incident parity mixtures allow a rational local quadratic particular field. This holds for every integer parent multipole ℓ ≥ 2 and every positive common frequency. Each admitted field gives a unique retarded completion and an exact outgoing complex strain in terms of linear reflection amplitudes.
 
 Aptifold formulated the classification question, derived the result, developed the follow-on analysis, and wrote the Lean formalization. Paul Wishall led the research project and coordinates publication.
+
+## Start a review
+
+- [Run the short Python certificate check](reproducibility/README.md#referee-quickstart) to reproduce the finite exclusion from the saved source coefficients.
+- [Reconstruct the source independently](https://aptifold.ai/research-lab/replicate#source-review) to check the projection and normalization against the published odd–odd kernel.
 
 ## Choose a Lean replay
 
@@ -34,12 +41,12 @@ The paper's [vector figures](paper/figures/) and the [data-driven figure source]
 
 The source, radiation convention, and prior quadrupolar polarization zeros are from [Bucciotti et al.](https://arxiv.org/abs/2609.20934v2). The pinned upstream numerical source inside the replay supplement retains its MIT notice. The material in this folder is the paper and its scientific evidence.
 
-Suggested citation · Aptifold Research, *Exactly two rational parity mixtures in quadratic Schwarzschild scattering*, preprint, 26 November 2026.
+Suggested preprint citation · Paul Wishall, *Exactly two rational parity mixtures in quadratic Schwarzschild scattering*, [v2, 30 December 2026](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering).
 
 This work is available for technical scrutiny. A concrete starting point is the first equation, coefficient, or normalization where an independent calculation differs.
 
 ## Release notes
 
-**27 November 2026.** The reviewer guide now starts with the certificate and strain checks and labels each Lean route. The [Lean 4.36.0 review](review-4.36.0/) replays Theorem 1 as stated in the [v1 preprint](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering). The theorem statements, constants, strain formulas, and benchmark values match the [26 November release](https://github.com/agentsidequests/aptifold-lean-proofs/tree/f31879f7d05e1333eebacbc69e668d83b48c1244/research/schwarzschild-quadratic-scattering).
+**27 November 2026.** The reviewer guide now starts with the certificate and strain checks and labels each Lean route. The [Lean 4.36.0 review](review-4.36.0/) replays Theorem 1 as stated in the [v1 archive PDF](https://github.com/paulwishall/aptifold-lean-proofs/blob/f31879f7d05e1333eebacbc69e668d83b48c1244/research/schwarzschild-quadratic-scattering/paper.pdf). The theorem statements, constants, strain formulas, and benchmark values match the [26 November release](https://github.com/agentsidequests/aptifold-lean-proofs/tree/f31879f7d05e1333eebacbc69e668d83b48c1244/research/schwarzschild-quadratic-scattering).
 
 **27 November 2026.** Added a [pass/fail polarization comparison](reproducibility/#check-the-polarization-zero-enclosures) and [GitHub replay checks](reproducibility/#github-replay-checks) for the v1 evidence.
