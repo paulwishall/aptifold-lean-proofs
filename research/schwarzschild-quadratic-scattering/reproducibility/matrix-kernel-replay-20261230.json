@@ -1,0 +1,41 @@
+{
+  "sourceRevision": "7b2f1f5bc579b965ed44448bd0276400598d0141",
+  "runDateUtc": "2026-12-30",
+  "status": "passed",
+  "scope": "Regeneration of the standalone matrix certificate data and kernel verification of the finite witness and conditional no-solution theorem.",
+  "lean": "Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "input": {
+    "archive": "referee-supplement.zip",
+    "sha256": "9adb1398862ee0516bc464c44e2c703f2b2475a6b1afd18c8a32bf6272f93388",
+    "sourceBlobs": {
+      "verify_matrix_lean.py": "65e08c0f4e903fb2d4ace982d4a4349e7cc77e71",
+      "MatrixCertificate.lean": "b67f6b5b909ae426290eb5fdfeff90aea7a24eec",
+      "MatrixCertificateData.lean": "73e2e7b415a67b34a87e27047bff01dad1083acc",
+      "AngularObstructionPilot.lean": "88978cb60c2978b4a63816c121c9768f3675dd31"
+    },
+    "regeneratedDataMatchesCommittedFile": true,
+    "matrixDataSha256": "ea817e3dafbce0fc2292df2768f82ce932f9c807824cafbe20d2adbcca359c28"
+  },
+  "axioms": {
+    "annihilates_column": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_projection_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "projected_source_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

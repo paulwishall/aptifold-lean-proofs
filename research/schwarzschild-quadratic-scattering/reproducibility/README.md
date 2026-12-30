@@ -97,6 +97,8 @@ python -B lean/verify_matrix_lean.py referee-supplement.zip --check-data lean/Ma
 
 The command `python -B lean/verify_matrix_lean.py referee-supplement.zip` checks the regenerated matrix certificate and associated no-solution theorem under standalone Lean 4.34.1. The main replay uses the source inputs in this folder with Lean 4.33.1 and includes the rational-class reduction.
 
+The [30 December 2026 kernel replay](matrix-kernel-replay-20261230.json) regenerated the published matrix input and checked all four statements listed in the record on Lean 4.34.1.
+
 ## Rebuild the source and check the numerical results
 
 After the [quickstart](#referee-quickstart), run `python -B review.py` from the extracted supplement directory to check the exact matrix certificate, compare the three generated source sectors and strain weights, and rerun the radial, independent contour and reflection checks. The script lists individual checks under `--help`.
