@@ -1,10 +1,14 @@
 # Aptifold Lean proofs
 
+Aptifold Research publishes Lean formalizations and the material needed to check the results. [Paul Wishall’s preprints and research profile](https://aptifold.ai/paul-wishall/#preprints)
+
 ## Black-hole perturbation theory
 
 [Exactly two rational parity mixtures in quadratic Schwarzschild scattering](research/schwarzschild-quadratic-scattering/) collects the paper, Lean formalization, and numerical replays. The proof covers the exact classification and the unique retarded field in the stated equal-frequency channel.
 
 [Start the scattering referee checks](research/schwarzschild-quadratic-scattering/reproducibility/README.md#referee-quickstart) with the exclusion certificate and the Table 1 strain benchmark.
+
+[Check the five saved Chen–Xie strain results](research/schwarzschild-quadratic-scattering/README.md#check-the-published-strain-benchmark) with standard Python and the published evidence.
 
 [Wronskian, radial current, and Green-kernel matching for the Schwarzschild Darboux map](research/schwarzschild-darboux-wronskian/) verifies the phase factor, the preserved real-frequency current, and the unit derivative jump on Lean 4.36.0.
 
