@@ -4,6 +4,8 @@ The Lean files prove the two-mixture classification for rational local particula
 
 ## Referee quickstart
 
+This quickstart uses the November v1 replay package. Theorem 1 and the five printed bounds in Table 1 match the [revised v2 manuscript](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering).
+
 The [Aptifold replication guide](https://aptifold.ai/research-lab/replicate#scattering-replay) has platform-specific commands and expected results.
 
 Download and extract the [referee supplement](referee-supplement.zip). Use Python 3.13 with Python-FLINT 0.9.0 (`python -m pip install python-flint==0.9.0`). Run the commands below from the extracted folder. Once Python-FLINT is installed, the supplement runs offline.
@@ -14,9 +16,9 @@ Download and extract the [referee supplement](referee-supplement.zip). Use Pytho
 python -B review.py --check certificate
 ```
 
-`PASS: certificate` confirms the witness annihilates all 30 columns of the 41-equation system and that the obstruction is nonzero on the stated parameter domain. The [full Lean replay](#replay-the-lean-proof) also checks the reduction from rational local fields to this system.
+`PASS: certificate` confirms the witness annihilates all 30 columns of the 41-equation system and that the obstruction is nonzero on the stated parameter domain. This check starts from the saved projected source coefficients. The [independent source guide](https://aptifold.ai/research-lab/replicate#source-review) shows where to begin with the published kernel. The [full Lean replay](#replay-the-lean-proof) also checks the reduction from rational local fields to this system.
 
-**Check the printed strain bounds against the archived intervals.** Save the [paper's TeX source](../paper/schwarzschild.tex) and supply its path.
+**Check the printed strain bounds against the archived intervals.** Save the [archived v1 TeX source](../paper/schwarzschild.tex) and supply its path. If you have the v2 TeX, the same command checks its five Table 1 bounds.
 
 ```sh
 python -B review.py --check table --manuscript "/path/to/schwarzschild.tex"
