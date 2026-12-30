@@ -14,6 +14,7 @@ Aptifold formulated the classification question, derived the result, developed t
 
 - [Run the short Python certificate check](reproducibility/README.md#referee-quickstart) to reproduce the finite exclusion from the saved source coefficients.
 - [Reconstruct the source independently](https://aptifold.ai/research-lab/replicate#source-review) to check the projection and normalization against the published odd–odd kernel.
+- [Report a reproducible disagreement on GitHub](https://github.com/paulwishall/aptifold-lean-proofs/issues/new?template=schwarzschild-review.md). Include the first differing result and enough context to reproduce it.
 
 ## Check the published strain benchmark
 
