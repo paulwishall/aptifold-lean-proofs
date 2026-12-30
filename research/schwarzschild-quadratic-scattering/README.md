@@ -2,7 +2,7 @@
 
 **Paul Wishall · Aptifold Research · Revised preprint v2 · 30 December 2026**
 
-[Read the v2 PDF](https://aptifold.ai/assets/research/schwarzschild-scattering/preprint-2026-12-30-v2.pdf) · [Read the revised preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering) · [v1 archive PDF](paper.pdf) · [v1 archive TeX](paper/schwarzschild.tex)
+[Read the v2 PDF](https://aptifold.ai/blog/schwarzschild-scattering/preprint-2026-12-30-v2.pdf) · [Abstract and citation](https://aptifold.ai/blog/schwarzschild-scattering/#manuscript) · [Read the revised preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering) · [v1 archive PDF](paper.pdf) · [v1 archive TeX](paper/schwarzschild.tex)
 
 The PDF and TeX here are the 26 November 2026 v1 archive. Theorem 1 and the five printed bounds in Table 1 match v2.
 

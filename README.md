@@ -12,6 +12,10 @@ Aptifold Research publishes Lean formalizations and the material needed to check
 
 [Wronskian, radial current, and Green-kernel matching for the Schwarzschild Darboux map](research/schwarzschild-darboux-wronskian/) verifies the phase factor, the preserved real-frequency current, and the unit derivative jump on Lean 4.36.0.
 
+### Related preprint
+
+Paul Wishall’s finite-band preprint has a public abstract, PDF and downloadable BibTeX. [Exact zeros and causal limits in finite-band Schwarzschild scattering](https://aptifold.ai/research/finite-band-schwarzschild-scattering/)
+
 ## Number theory
 
 Lean source for Aptifold’s November 23, 2026 work on prime intervals and proof-network statements. The two Erdős #849 certificates cover 1.098 billion and 7.711 billion integer starting points. Aptifold also found a boundary case that refutes two auxiliary statements in the Erdős #257 proof tree.

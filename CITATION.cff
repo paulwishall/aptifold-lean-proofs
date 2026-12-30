@@ -4,5 +4,5 @@ title: "Aptifold Lean proofs"
 type: software
 authors:
   - name: Aptifold Research
-repository-code: "https://github.com/agentsidequests/aptifold-lean-proofs"
+repository-code: "https://github.com/paulwishall/aptifold-lean-proofs"
 abstract: "A collection of Lean formalizations and reproducibility material from Aptifold Research. Individual folders document their sources, authorship, and replay."
