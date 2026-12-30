@@ -2,7 +2,7 @@
 
 **Paul Wishall · Aptifold Research · Revised preprint v2 · 30 December 2026**
 
-[Read the revised preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering) · [v1 archive PDF](paper.pdf) · [v1 archive TeX](paper/schwarzschild.tex)
+[Read the v2 PDF](https://aptifold.ai/assets/research/schwarzschild-scattering/preprint-2026-12-30-v2.pdf) · [Read the revised preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.rational-parity-mixtures-schwarzschild-scattering) · [v1 archive PDF](paper.pdf) · [v1 archive TeX](paper/schwarzschild.tex)
 
 The PDF and TeX here are the 26 November 2026 v1 archive. Theorem 1 and the five printed bounds in Table 1 match v2.
 
@@ -14,6 +14,18 @@ Aptifold formulated the classification question, derived the result, developed t
 
 - [Run the short Python certificate check](reproducibility/README.md#referee-quickstart) to reproduce the finite exclusion from the saved source coefficients.
 - [Reconstruct the source independently](https://aptifold.ai/research-lab/replicate#source-review) to check the projection and normalization against the published odd–odd kernel.
+
+## Check the published strain benchmark
+
+Aptifold ran the public nonlinear Schwarzschild solver by Jiaqi Chen and Yu-Cun Xie at its documented revision. All five Table 1 entries agree at the printed precision for both contours. [Results, conventions, and full solver runbook](https://aptifold.ai/research-lab/replicate#chen-xie-table1) · [Solver authors and companion citation](https://github.com/YucunXie/Nonlinear_Response_RWZ/blob/edf894d29d1ed07166e1b043c22b490fa3eaad85/README.md#citation)
+
+Download the [sector evidence](https://aptifold.ai/assets/research/schwarzschild-scattering/chen-xie-table1-620993ce11da.json) and the [original referee ZIP](reproducibility/referee-supplement.zip). Save both in this directory, then run the check with Python 3.10 or later:
+
+```sh
+python -B reproducibility/review-chen-xie-table1.py chen-xie-table1-620993ce11da.json referee-supplement.zip
+```
+
+The check recombines the saved sectors with exact rational arithmetic and verifies the printed strain and radial error limit for both contours. The original referee ZIP supplies the radial intervals at their archived precision. The JSON also provides rounded summaries for reading. The classification proof and rebuilding the radial solutions have separate review paths.
 
 ## Choose a Lean replay
 
